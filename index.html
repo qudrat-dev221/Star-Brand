@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="media.css" />
+    <title>Star Brand</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+      <div class="container d-flex align-items-center justify-content-between">
+        <a href="index.html" class="navbar-brand ps-2">STAR BRAND</a>
+
+        <!-- d-lg-none wala cart icon yahan se hata diya gaya hai -->
+
+        <button
+          class="navbar-toggler toggleButton"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-controls="navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="#" class="nav-link">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">PRODUCTS</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">CONTACT US</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">QUERY</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="d-none d-lg-block">
+          <button class="cart-btn">
+            <a href="#" class="cart-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <!-- offcanvas -->
+    <div
+      class="offcanvas offcanvas-start"
+      tabindex="-1"
+      id="mobileMenu"
+      aria-labelledby="offcanvasExampleLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+          <a href="index.html" class="navbar-brand ps-2">STAR BRAND</a>
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body px-3">
+        <div class="row g-3">
+          <!-- first -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-house fa-lg"></i>
+              <a href="index.html" class="text-success text-decoration-none"
+                >Home</a
+              >
+            </div>
+          </div>
+
+          <!-- second -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-box fa-lg"></i>
+              <a href="products.html" class="text-success text-decoration-none"
+                >Products</a
+              >
+            </div>
+          </div>
+
+          <!-- third -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-phone fa-lg"></i>
+              <a href="contact.html" class="text-success text-decoration-none"
+                >Contact</a
+              >
+            </div>
+          </div>
+
+          <!-- fourth -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-circle-question fa-lg"></i>
+              <a href="query.html" class="text-success text-decoration-none"
+                >Query</a
+              >
+            </div>
+          </div>
+          <!-- fifth -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-cart-shopping fs-3"></i>
+              <a href="query.html" class="text-success text-decoration-none"
+                >Carts</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- offcanvas -->
+    <!-- NAVBAR -->
+    <!-- new section  -->
+    <!-- CAROUSEL SLIDER -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/Images/1.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Best <b class="caption-color">Organic</b> Items</h5>
+            <p>Some representative placeholder content for the first slide.</p>
+
+            <div class="slider-btn">
+              <button class="btn btn-1">Products</button>
+              <button class="btn btn-1">Contact</button>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="/Images/2.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Best <b class="caption-color">Products</b> Less Price</h5>
+            <p>Some representative placeholder content for the second slide.</p>
+            <div class="slider-btn">
+              <button class="btn btn-1">Products</button>
+              <button class="btn btn-1">Contact</button>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="/Images/3.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5><b class="caption-color">Thanks</b> For Choose Us</h5>
+            <p>Some representative placeholder content for the third slide.</p>
+            <div class="slider-btn">
+              <button class="btn btn-1">Products</button>
+              <button class="btn btn-1">Contact</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- CAROUSEL SLIDER -->
+
+    <!-- Description Section -->
+    <div class="container-fluid py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center" id="midlePart">
+          <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+            <img
+              src="/Images/1.jpg"
+              alt="Best Organic Fruits from Pakistan"
+              class="img-fluid rounded-3 shadow-lg"
+              style="max-height: 500px; object-fit: cover"
+            />
+          </div>
+          <div class="col-lg-6 ps-lg-5">
+            <h2 class="fw-bold text-success mb-4">
+              Pakistan's Best Organic Fruits<br />
+              <span class="text-dark">& Natural Products</span>
+            </h2>
+
+            <div class="d-flex mb-4">
+              <div class="me-4">
+                <div
+                  class="bg-success bg-opacity-10 p-3 rounded-circle d-inline-block"
+                >
+                  <i class="fas fa-certificate text-success fs-4"></i>
+                </div>
+              </div>
+              <div>
+                <h5 class="fw-bold">Certified Organic</h5>
+                <p class="text-muted mb-0">
+                  POCA certified fruits and organic products from trusted
+                  Pakistani farms
+                </p>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Seasonal Fruits</h6>
+                  <p class="small text-muted">
+                    Mangoes, oranges, apples and more - all chemical-free
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Dry Fruits</h6>
+                  <p class="small text-muted">
+                    Premium quality almonds, walnuts and dates
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Organic Pulses</h6>
+                  <p class="small text-muted">
+                    Daals and chana grown without pesticides
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Natural Spices</h6>
+                  <p class="small text-muted">
+                    Pure haldi, lal mirch and other traditional spices
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Description Section -->
+
+    <!-- PULSES SECTION START -->
+    <section class="container-fluid py-2 bg-white">
+      <div class="container bg-light p-3">
+        <h4 class="py-3">PULSES</h4>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti,
+          fuga?
+        </p>
+        <div class="row">
+          <!-- Card 1 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/1.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Green Gram</h5>
+                  <div class="price">
+                    <span class="text-success">$19.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$21.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/2.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Red Lentils</h5>
+                  <div class="price">
+                    <span class="text-success">$12.50</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$14.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/3.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Chickpeas</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/4.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Black-eyed Beans</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/5.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Split Yellow Peas</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/6.png"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Split Black Gram</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PULSES SECTION END -->
+
+    <!-- SPICIES & CONDIMENTS SECTION START -->
+    <section class="container-fluid py-2 bg-white">
+      <div class="container bg-light p-3">
+        <h4 class="py-3">SPICIES & CONDIMENTS</h4>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti,
+          fuga?
+        </p>
+        <div class="row">
+          <!-- Card 1 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/1.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Coriander Powder</h5>
+                  <div class="price">
+                    <span class="text-success">$19.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$21.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/2.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Red Chili Powder</h5>
+                  <div class="price">
+                    <span class="text-success">$12.50</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$14.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/3.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Turmeric Powder</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/4.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Tomato Ketchup</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/5.jpg"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Vinegar</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+          >
+            <div class="card shadow" style="width: 18rem">
+              <img
+                src="./Images/Pulses/6.png"
+                class="card-img-top"
+                style="height: 275px; object-fit: cover"
+                alt="..."
+              />
+              <div class="card-body">
+                <div class="card-title text-black text-center p-2">
+                  <h5 class="">Green Chili Sauce</h5>
+                  <div class="price">
+                    <span class="text-success">$10.00</span>
+                    <span class="text-decoration-line-through text-danger"
+                      >$13.00</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="border-top w-100 d-flex align-items-center justify-content-evenly"
+                >
+                  <div class="text-center w-50">
+                    <i class="fa-solid fa-circle-info text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >View Details</a
+                    >
+                  </div>
+                  <div class="text-center w-50 border-start border-2 py-2">
+                    <i class="fa-solid fa-lock text-success"></i>
+                    <a href="#" class="text-decoration-none text-black"
+                      >Add To Cart</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SPICIES & CONDIMENTS SECTION END -->
+
+    <!-- FOOTER -->
+    <!-- Footer Section - Pure Bootstrap -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Brand Info Column -->
+          <div class="col-lg-4 col-md-6">
+            <h5 class="text-success mb-3 fw-bold">STAR BRAND</h5>
+            <p class="text-white-50">
+              Providing high quality organic products since 2010. We believe in
+              sustainable farming and healthy living.
+            </p>
+            <div class="mt-3">
+              <a href="#" class="text-white me-3 fs-5"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="text-white me-3 fs-5"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-white me-3 fs-5"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-white fs-5"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="text-success mb-3 fw-bold">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-white text-decoration-none d-flex align-items-center"
+                  ><i
+                    class="fas fa-chevron-right text-success me-2"
+                    style="width: 15px"
+                  ></i
+                  >Home</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-white text-decoration-none d-flex align-items-center"
+                  ><i
+                    class="fas fa-chevron-right text-success me-2"
+                    style="width: 15px"
+                  ></i
+                  >Products</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-white text-decoration-none d-flex align-items-center"
+                  ><i
+                    class="fas fa-chevron-right text-success me-2"
+                    style="width: 15px"
+                  ></i
+                  >About Us</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#"
+                  class="text-white text-decoration-none d-flex align-items-center"
+                  ><i
+                    class="fas fa-chevron-right text-success me-2"
+                    style="width: 15px"
+                  ></i
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white text-decoration-none d-flex align-items-center"
+                  ><i
+                    class="fas fa-chevron-right text-success me-2"
+                    style="width: 15px"
+                  ></i
+                  >FAQ</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Info Column -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-success mb-3 fw-bold">Contact Us</h5>
+            <ul class="list-unstyled text-white-50">
+              <li class="mb-3 d-flex">
+                <i class="fas fa-map-marker-alt text-success me-3 mt-1"></i>
+                <span>123 Organic Street, Farm City</span>
+              </li>
+              <li class="mb-3 d-flex">
+                <i class="fas fa-phone text-success me-3 mt-1"></i>
+                <span>+1 234 567 890</span>
+              </li>
+              <li class="mb-3 d-flex">
+                <i class="fas fa-envelope text-success me-3 mt-1"></i>
+                <span>info@starbrand.com</span>
+              </li>
+              <li class="d-flex">
+                <i class="fas fa-clock text-success me-3 mt-1"></i>
+                <span>Mon-Sat: 9AM - 6PM</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter Column -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-success mb-3 fw-bold">Newsletter</h5>
+            <p class="text-white-50">
+              Subscribe to get updates on new products and offers.
+            </p>
+            <div class="input-group mb-3">
+              <input
+                type="email"
+                class="form-control bg-secondary border-0 text-white"
+                placeholder="Your Email"
+              />
+              <button class="btn btn-success" type="button">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+            <p class="small text-white-50">
+              We'll never share your email with anyone else.
+            </p>
+          </div>
+        </div>
+
+        <hr class="my-4 bg-success" />
+
+        <!-- Copyright Row -->
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+            <p class="small text-white-50 mb-0">
+              &copy; 2023 Star Brand. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <ul class="list-inline mb-0">
+              <li class="list-inline-item">
+                <a href="#" class="text-white text-decoration-none small"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li class="list-inline-item">
+                <span class="text-white-50 mx-1">•</span>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" class="text-white text-decoration-none small"
+                  >Terms of Use</a
+                >
+              </li>
+              <li class="list-inline-item">
+                <span class="text-white-50 mx-1">•</span>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" class="text-white text-decoration-none small"
+                  >Sitemap</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- FOOTER -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.min.js"></script>
+  </body>
+</html>

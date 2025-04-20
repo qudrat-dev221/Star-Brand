@@ -1,0 +1,159 @@
+/* Extra Small Devices (300px - 575px) - Small Mobile Phones */
+@media (min-width: 300px) and (max-width: 575px) {
+
+    /* Navbar Adjustments */
+    .navbar-brand {
+        font-size: 1.1rem;
+        padding-left: 0.5rem;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        padding: 0.3rem 0;
+    }
+
+    /* Carousel/Slider */
+    .carousel-item {
+        height: 40vh;
+    }
+
+    .carousel-caption {
+        bottom: 10px;
+        padding: 0 10px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.1rem;
+        margin-bottom: 0;
+    }
+
+    .carousel-caption p {
+        display: none;
+        /* Hide text on very small screens */
+    }
+
+    .slider-btn {
+        margin-top: 10px;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .slider-btn .btn {
+        padding: 2px 8px;
+        font-size: 0.7rem;
+    }
+
+    /* Middle Content Section */
+    #midlePart {
+        flex-direction: column;
+    }
+
+    #midlePart img {
+        height: 180px;
+        margin-bottom: 10px;
+    }
+
+    #midlePart h3 {
+        font-size: 1.3rem;
+    }
+
+    /* Product Cards */
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    .card-title h5 {
+        font-size: 0.9rem;
+    }
+
+    .price {
+        font-size: 0.8rem;
+    }
+
+    /* Offcanvas Menu */
+    .offcanvas-body .fa-lg {
+        font-size: 1em;
+    }
+
+    .offcanvas-body a {
+        font-size: 0.8rem;
+    }
+}
+
+/* Small Devices (576px - 776px) - Large Phones/Phablets */
+@media (min-width: 576px) and (max-width: 776px) {
+
+    /* Navbar */
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+
+    /* Carousel */
+    .carousel-item {
+        height: 50vh;
+    }
+
+    .carousel-caption {
+        bottom: 30px;
+        padding: 0 20px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.4rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.8rem;
+        display: block;
+    }
+
+    .slider-btn {
+        margin-top: 15px;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .slider-btn .btn {
+        padding: 3px 12px;
+        font-size: 0.8rem;
+    }
+
+    /* Middle Content */
+    #midlePart img {
+        height: 220px;
+    }
+
+    /* Product Cards */
+    .card-img-top {
+        height: 220px;
+    }
+
+    /* Cart Button */
+    .cart-btn {
+        height: 1.5rem;
+        width: 2.8rem;
+    }
+
+    .cart-icon {
+        font-size: 0.8rem;
+    }
+}
+
+/* Landscape Mode Adjustments */
+@media (min-width: 300px) and (max-width: 776px) and (orientation: landscape) {
+    .carousel-item {
+        height: 80vh;
+    }
+
+    #midlePart img {
+        height: 160px;
+    }
+
+    .navbar-collapse {
+        background-color: rgba(255, 255, 255, 0.98);
+    }
+}

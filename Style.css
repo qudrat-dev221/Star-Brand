@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: rgba(245, 245, 245, 0.724);
+}
+
+.navbar {
+    padding: 0.8rem 0;
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #198754;
+    /* Bootstrap success green */
+}
+
+.toggleButton {
+    border: none;
+    outline: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(33, 37, 41, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.nav-link {
+    font-size: 1rem;
+    color: #198754;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0a6847;
+    border-bottom: 2px solid #0a6847;
+}
+
+.cart-btn{
+    padding: 5px ;
+    font-size: 10px;
+    background-color: white;
+    outline: none;
+    border: none;
+    border: 2px solid green;
+    height: 1.7rem;
+    width: 3rem;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.cart-btn a i{
+    font-size: 0.9rem;
+}
+
+
+
+.cart-icon {
+    font-size: 1rem;
+    color: green;
+    transition: 0.3s;
+    padding: 0;
+}
+
+.cart-btn:hover{
+   background-color: rgb(151, 231, 151);
+  color: white;
+   
+}
+
+
+
+
+img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    /* ensures image covers the space without distortion */
+}
+
+.carousel-item{
+    height: 100vh;
+    min-height: 300px;
+    background: no-repeat scroll center scroll;
+    -webkit-background-size : cover;
+    background-size: cover;
+}
+
+.carousel-item::before{
+    content: " ";
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    right: 0;
+    background: gray;
+    opacity: 0.3;
+}
+
+.carousel-caption{
+    bottom: 100px;
+    padding-left: 100px;
+    padding-right: 100px ;
+}
+
+.carousel-caption h5{
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.caption-color{
+    color: green;
+}
+
+.carousel-caption p{
+    font-size: 18px;
+}
+
+.slider-btn{
+    margin-top: 50px ;
+}
+
+
+
+.slider-btn .btn{
+    background-color:green;
+    color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+   
+   
+}
+
+.slider-btn .btn:hover{
+    background-color: white;
+    color: green;
+    border: 2px solid green;
+}
+
+.slider-btn :first-child {
+    background-color: white;
+    color: green;
+    border: 2px solid green;
+}
+
+.slider-btn :first-child:hover{
+    background-color: green;
+    
+    color: white;
+    border: 2px solid white;
+}
+
+#midlePart p,ul,li{
+font-size: 0.8;
+}
+
+#midlePart h3{
+    padding-top: 10px;
+}
+
+
+.card a,i{
+    font-size: 0.7rem;
+}
+
+.card h5{
+    color: green;
+    font-weight: 500;
+}
+
+section h4{
+    color: green;
+    font-weight: 600;
+    padding: 0 10px;
+}
+
+section p{
+    padding: 0 10px;
+    font-size: 0.9rem;
+}
