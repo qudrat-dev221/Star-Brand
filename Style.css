@@ -194,6 +194,25 @@ section p{
 }
 
 
+.visitBtn{
+    width: 40%;
+    color: white;
+    background-color: red;
+    outline: none;
+    border: none;
+}
+
+
+.visitBtn a{
+    color: white;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+
+
+
+
 
 
 
