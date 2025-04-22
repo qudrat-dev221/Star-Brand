@@ -209,7 +209,26 @@ section p{
     font-size: 1.1rem;
 }
 
+.car{
+    /* transition: all 1s ease-in-out; */
+    transition: transform 0.3s ease;
+}
 
+.card:hover{
+   transform: translateY(-5px);
+   box-shadow:0 10px 20px rgba(0, 0, 0, 0.1) ;
+   border: 2px;
+}
+
+.reviewBtn{
+    width: 250px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
 
 
 

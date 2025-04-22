@@ -157,3 +157,10 @@
         background-color: rgba(255, 255, 255, 0.98);
     }
 }
+
+
+  @media (max-width: 576px) {
+      form input[type="email"] {
+          width: 60% !important;
+      }
+  }
