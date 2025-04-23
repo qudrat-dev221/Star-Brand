@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+      <div class="container d-flex align-items-center justify-content-between">
+        <a href="index.html" class="navbar-brand ps-2">STAR BRAND</a>
+
+        <!-- d-lg-none wala cart icon yahan se hata diya gaya hai -->
+
+        <button
+          class="navbar-toggler toggleButton"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+          aria-controls="navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#Products" class="nav-link">PRODUCTS</a>
+            </li>
+            <li class="nav-item">
+              <a href="Contact.html" class="nav-link">CONTACT US</a>
+            </li>
+            <li class="nav-item">
+              <a href="Query.html" class="nav-link">QUERY</a>
+            </li>
+            <li class="nav-item">
+              <a href="Aboutus.html" class="nav-link">ABOUT US</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="d-none d-lg-block">
+          <button class="cart-btn">
+            <a href="#" class="cart-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <!-- offcanvas -->
+    <div
+      class="offcanvas offcanvas-start"
+      tabindex="-1"
+      id="mobileMenu"
+      aria-labelledby="offcanvasExampleLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+          <a href="index.html" class="navbar-brand ps-2">STAR BRAND</a>
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body px-3">
+        <div class="row g-3">
+          <!-- first -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-house fa-lg"></i>
+              <a href="index.html" class="text-success text-decoration-none"
+                >Home</a
+              >
+            </div>
+          </div>
+
+          <!-- second -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-box fa-lg"></i>
+              <a
+                href="index.html#Products"
+                class="text-success text-decoration-none"
+                >Products</a
+              >
+            </div>
+          </div>
+
+          <!-- third -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-phone fa-lg"></i>
+              <a href="contact.html" class="text-success text-decoration-none"
+                >Contact</a
+              >
+            </div>
+          </div>
+
+          <!-- fourth -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-circle-question fa-lg"></i>
+              <a href="Query.html" class="text-success text-decoration-none"
+                >Query</a
+              >
+            </div>
+          </div>
+          <!-- fifth -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-address-card fa-lg"></i>
+              <a href="Aboutus.html" class="text-success text-decoration-none"
+                >About Us</a
+              >
+            </div>
+          </div>
+          <!-- Sixth  -->
+          <div class="col-6 text-success text-center align-content-center">
+            <div
+              class="d-flex flex-column justify-content-center align-items-center py-3 gap-2"
+            >
+              <i class="fa-solid fa-cart-shopping fa-lg"></i>
+              <a href="#" class="text-success text-decoration-none">Carts</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- offcanvas -->
+    <!-- NAVBAR -->
+    <!-- fist section start-->
+    <div class="container-fluid px-3 py-5 mt-5">
+      <div class="container border-bottom border-success p-4">
+        <h2 class="text-center fw-bold text-success">About Us</h2>
+
+        <div class="row align-items-center mt-4 align-content-center">
+          <div class="col-md-6">
+            <h3 class="fw-bold">We Are Your Favourite Store.</h3>
+            <p>
+              Tuas quisquam quo gravida proident harum, aptent ligula anim
+              consequuntur, ultrices mauris, nunc voluptates lobortis, varius,
+              potenti placeat! Fuga omnis. Cubilia congue. Recusandae. Vero
+              penatibus quasi! Nostra tenetur dignissimos ultrices natus
+              distinctio ultrices consequuntur numqu.
+            </p>
+          </div>
+          <div
+            class="col-md-6 d-flex justify-content-center align-items-center"
+          >
+            <img
+              src="./Review/review 1.png"
+              class="img-fluid rounded"
+              alt="Review Image"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- first secion end  -->
+
+    <!-- second section start  -->
+    <div class="container-fluid bg-black">
+      <div class="container p-5">
+        <div class="text-center">
+          <h3 class="text-white">Numbers Speak For Themselves!</h3>
+        </div>
+        <div class="row">
+          <div class="col-md-5 p-3">
+            <div class="text-center p-3 text-white">
+              <h4 class="p-1">5,000+</h4>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 300;
+                  color: #ccc;
+                  margin: 0;
+                "
+              >
+                Curated Products
+              </p>
+            </div>
+            <div class="text-center p-1 text-white">
+              <h4>40+</h4>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 300;
+                  color: #ccc;
+                  margin: 0;
+                "
+              >
+                Product Categories
+              </p>
+            </div>
+          </div>
+          <div class="col-md-7 p-4">
+            <div class="text-center text-white">
+              <h4 class="p-2">5,000+</h4>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 300;
+                  color: #ccc;
+                  margin: 0;
+                "
+              >
+                Curated Products
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- second section end  -->
+
+    <!-- third section start  -->
+    <div class="container-fluid p-5">
+      <div class="container py-3 border px-5 border-success">
+        <div class="row align-items-center" id="midlePart">
+          <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+            <img
+              src="./Review/review 3.png"
+              alt="Best Organic Fruits from Pakistan"
+              class="img-fluid rounded-3 shadow-lg"
+              style="max-height: 500px; object-fit: cover"
+            />
+          </div>
+          <div class="col-lg-6 ps-lg-5">
+            <h2 class="fw-bold text-success mb-4">
+              Pakistan's Best Organic Fruits<br />
+            </h2>
+
+            <div class="d-flex mb-4">
+              <div class="me-4">
+                <div
+                  class="bg-success bg-opacity-10 p-3 rounded-circle d-inline-block"
+                >
+                  <i class="fas fa-certificate text-success fs-4"></i>
+                </div>
+              </div>
+              <div>
+                <h5 class="fw-bold">Certified Organic</h5>
+                <p class="text-muted mb-0">
+                  POCA certified fruits and organic products from trusted
+                  Pakistani farms
+                </p>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Seasonal Fruits</h6>
+                  <p class="small text-muted">
+                    Mangoes, oranges, apples and more - all chemical-free
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Dry Fruits</h6>
+                  <p class="small text-muted">
+                    Premium quality almonds, walnuts and dates
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Organic Pulses</h6>
+                  <p class="small text-muted">
+                    Daals and chana grown without pesticides
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-start border-3 border-success ps-3">
+                  <h6 class="fw-bold text-uppercase">Natural Spices</h6>
+                  <p class="small text-muted">
+                    Pure haldi, lal mirch and other traditional spices
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- button start shoppin  -->
+        <div class="text-center mt-2 p-5">
+          <button class="rounded p-2 bg-success text-white border-0">
+            <i class="fa-solid fa-cart-shopping text-white"></i>
+            <a href="index.html" class="text-decoration-none text-white"
+              >Start Shopping</a
+            >
+          </button>
+        </div>
+        <!-- button start shoppin  -->
+      </div>
+    </div>
+    <!-- third section end  -->
+
+    <!-- footer start  -->
+    <footer class="text-white pt-5 pb-3" style="background-color: #1c1e1f">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- Logo & Subscribe -->
+          <div class="col-lg-4">
+            <h3 class="mb-2 text-success">STAR BRAND</h3>
+            <p class="text-light small">
+              Smoothies made primarily from fresh or frozen produce may increase
+              your consumption of fruits,
+            </p>
+            <form
+              class="d-flex flex-column align-items-start gap-2 flex-sm-row"
+            >
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Subscribe with us"
+                style="width: 60%; font-size: 13px"
+              />
+              <button
+                type="submit"
+                class="btn btn-warning text-dark px-4"
+                style="font-size: 13px"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-lg-3">
+            <h5 class="mb-3 text-success">Contact us</h5>
+            <p class="mb-1 small">
+              <i class="fas fa-phone text-warning me-2"></i>(+44) 123 456 789
+            </p>
+            <p class="mb-1 small">
+              <i class="fas fa-envelope text-warning me-2"></i>info@example.com
+            </p>
+            <p class="mb-1 small">
+              <i class="fas fa-map-marker-alt text-warning me-2"></i>66 Guild
+              Street 512B, Great North Town.
+            </p>
+          </div>
+
+          <!-- Useful Links -->
+          <div class="col-lg-2">
+            <h6 class="mb-3 text-success">Useful Links</h6>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="#" class="text-light text-decoration-none">Home</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none"></a>Products
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">About Us</a>
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none"
+                  >Contact Us</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-light text-decoration-none">Query</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Latest News -->
+          <div class="col-lg-3">
+            <h6 class="text-success mb-3">Latest News</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2">
+                <strong class="d-block text-light"
+                  >Why you should eat fruits
+                </strong>
+                <small class="text-warning">10 June, 2023</small>
+              </li>
+              <li class="mb-2">
+                <strong class="d-block text-light"
+                  >Know what you're eating – our story</strong
+                >
+                <small class="text-warning">10 June, 2023</small>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="text-center mt-4 border-top pt-3 small">
+          <p class="mb-0">
+            © 2025 STAR BRAND Powered by
+            <a href="#" class="text-warning text-decoration-none"
+              >Aptech Gulshan Center</a
+            >
+          </p>
+          <div class="mt-2">
+            <a href="#" class="text-warning me-3"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-warning me-3"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="text-warning me-3"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

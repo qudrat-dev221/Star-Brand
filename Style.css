@@ -13,6 +13,9 @@ body{
     background-color: rgba(245, 245, 245, 0.724);
 }
 
+html{
+    scroll-behavior: smooth;
+}
 .navbar {
     padding: 0.8rem 0;
 }
