@@ -9,13 +9,14 @@
 
 
 
-body{
+body {
     background-color: rgba(245, 245, 245, 0.724);
 }
 
-html{
+html {
     scroll-behavior: smooth;
 }
+
 .navbar {
     padding: 0.8rem 0;
 }
@@ -24,7 +25,7 @@ html{
     font-size: 1.7rem;
     font-weight: 600;
     color: #198754;
-    /* Bootstrap success green */
+    
 }
 
 .toggleButton {
@@ -48,8 +49,8 @@ html{
     border-bottom: 2px solid #0a6847;
 }
 
-.cart-btn{
-    padding: 5px ;
+.cart-btn {
+    padding: 5px;
     font-size: 10px;
     background-color: white;
     outline: none;
@@ -65,7 +66,7 @@ html{
     border-radius: 5px;
 }
 
-.cart-btn a i{
+.cart-btn a i {
     font-size: 0.9rem;
 }
 
@@ -78,10 +79,10 @@ html{
     padding: 0;
 }
 
-.cart-btn:hover{
-   background-color: rgb(151, 231, 151);
-  color: white;
-   
+.cart-btn:hover {
+    background-color: rgb(151, 231, 151);
+    color: white;
+
 }
 
 
@@ -91,18 +92,18 @@ img {
     width: 100%;
     height: 100vh;
     object-fit: cover;
-    /* ensures image covers the space without distortion */
+   
 }
 
-.carousel-item{
+.carousel-item {
     height: 100vh;
     min-height: 300px;
     background: no-repeat scroll center scroll;
-    -webkit-background-size : cover;
+    -webkit-background-size: cover;
     background-size: cover;
 }
 
-.carousel-item::before{
+.carousel-item::before {
     content: " ";
     display: block;
     position: absolute;
@@ -114,41 +115,41 @@ img {
     opacity: 0.3;
 }
 
-.carousel-caption{
+.carousel-caption {
     bottom: 100px;
     padding-left: 100px;
-    padding-right: 100px ;
+    padding-right: 100px;
 }
 
-.carousel-caption h5{
+.carousel-caption h5 {
     font-size: 50px;
     font-weight: 700;
 }
 
-.caption-color{
+.caption-color {
     color: green;
 }
 
-.carousel-caption p{
+.carousel-caption p {
     font-size: 18px;
 }
 
-.slider-btn{
-    margin-top: 50px ;
+.slider-btn {
+    margin-top: 50px;
 }
 
 
 
-.slider-btn .btn{
-    background-color:green;
+.slider-btn .btn {
+    background-color: green;
     color: white;
     border: 2px solid white;
     border-radius: 10px;
-   
-   
+
+
 }
 
-.slider-btn .btn:hover{
+.slider-btn .btn:hover {
     background-color: white;
     color: green;
     border: 2px solid green;
@@ -160,44 +161,47 @@ img {
     border: 2px solid green;
 }
 
-.slider-btn :first-child:hover{
+.slider-btn :first-child:hover {
     background-color: green;
-    
+
     color: white;
     border: 2px solid white;
 }
 
-#midlePart p,ul,li{
-font-size: 0.8;
+#midlePart p,
+ul,
+li {
+    font-size: 0.8;
 }
 
-#midlePart h3{
+#midlePart h3 {
     padding-top: 10px;
 }
 
 
-.card a,i{
+.card a,
+i {
     font-size: 0.7rem;
 }
 
-.card h5{
+.card h5 {
     color: green;
     font-weight: 500;
 }
 
-section h4{
+section h4 {
     color: green;
     font-weight: 600;
     padding: 0 10px;
 }
 
-section p{
+section p {
     padding: 0 10px;
     font-size: 0.9rem;
 }
 
 
-.visitBtn{
+.visitBtn {
     width: 40%;
     color: white;
     background-color: red;
@@ -206,24 +210,24 @@ section p{
 }
 
 
-.visitBtn a{
+.visitBtn a {
     color: white;
     font-weight: 500;
     font-size: 1.1rem;
 }
 
-.car{
+.car {
     /* transition: all 1s ease-in-out; */
     transition: transform 0.3s ease;
 }
 
-.card:hover{
-   transform: translateY(-5px);
-   box-shadow:0 10px 20px rgba(0, 0, 0, 0.1) ;
-   border: 2px;
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 2px;
 }
 
-.reviewBtn{
+.reviewBtn {
     width: 250px;
     padding: 10px 20px;
     font-size: 1.2rem;
@@ -232,11 +236,3 @@ section p{
     outline: none;
     cursor: pointer;
 }
-
-
-
-
-
-
-
-
