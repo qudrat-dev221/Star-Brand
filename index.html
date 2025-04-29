@@ -3,14 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Aos animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Aos animation -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="bootstrap-5.3.5-dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
@@ -24,7 +24,9 @@
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
       <div class="container d-flex align-items-center justify-content-between">
-        <a href="index.html" class="navbar-brand ps-2">STAR BRAND</a>
+        <a href="index.html" class="navbar-brand ps-2" data-aos="fade-right"
+          >STAR BRAND</a
+        >
 
         <!-- d-lg-none wala cart icon yahan se hata diya gaya hai -->
 
@@ -40,25 +42,25 @@
 
         <div class="collapse navbar-collapse justify-content-center" id="">
           <ul class="navbar-nav">
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="index.html" class="nav-link">HOME</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="#Products" class="nav-link">PRODUCTS</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="Contact.html" class="nav-link">CONTACT US</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="Query.html" class="nav-link">QUERY</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="Aboutus.html" class="nav-link">ABOUT US</a>
             </li>
           </ul>
         </div>
 
-        <div class="d-none d-lg-block">
+        <div class="d-none d-lg-block" data-aos="fade-right">
           <button class="cart-btn">
             <a href="#" class="cart-icon">
               <i class="fa-solid fa-cart-shopping"></i>
@@ -257,7 +259,7 @@
     <div class="container-fluid py-5 bg-light">
       <div class="container">
         <div class="row align-items-center" id="midlePart">
-          <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+          <div class="col-lg-6 col-12 mb-4 mb-lg-0" data-aos="fade-right">
             <img
               src="./Images/description/description image.webp"
               alt="Best Organic Fruits from Pakistan"
@@ -265,7 +267,7 @@
               style="max-height: 500px; object-fit: cover"
             />
           </div>
-          <div class="col-lg-6 ps-lg-5">
+          <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
             <h2 class="fw-bold text-success mb-4">
               Pakistan's Best Organic Fruits<br />
             </h2>
@@ -347,6 +349,7 @@
           <!-- Card 1 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -371,7 +374,7 @@
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
                     <a
-                      href="./Detail Pages/page1.html"
+                      href="./Detail Pages/Pulses/greengram.html"
                       class="text-decoration-none text-black"
                       >View Details</a
                     >
@@ -390,6 +393,7 @@
           <!-- Card 2 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -413,7 +417,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Pulses/Red Lentils.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -431,6 +435,7 @@
           <!-- Card 3 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -454,7 +459,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Pulses/Chickpead.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -472,6 +477,7 @@
           <!-- Card 4 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -495,7 +501,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Pulses/Black-eyed Beans.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -513,6 +519,7 @@
           <!-- Card 5 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -536,7 +543,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Pulses/Split Yellow Peas.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -554,6 +561,7 @@
           <!-- Card 6 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -577,7 +585,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Pulses/Split Black Gram.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -609,6 +617,7 @@
           <!-- Card 1 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -632,7 +641,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Spieces & Condiments/Coriander Power.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -650,6 +659,7 @@
           <!-- Card 2 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -673,7 +683,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Spieces & Condiments/Red Chili Powder.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -691,6 +701,7 @@
           <!-- Card 3 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -714,7 +725,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Spieces & Condiments/Turmeric Powder.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -732,6 +743,7 @@
           <!-- Card 4 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -755,7 +767,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Spieces & Condiments/Tomato Ketchup.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -773,6 +785,7 @@
           <!-- Card 5 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -796,7 +809,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Spieces & Condiments/vinegar.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -814,6 +827,7 @@
           <!-- Card 6 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -837,7 +851,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Spieces & Condiments/Green Chili Sauce.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -869,10 +883,11 @@
           <!-- Card 1 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
-                src="./Images/cooking oil/Dalda Cooking Oil.png"
+                src="./Images/Oil/dalda.png"
                 class="card-img-top"
                 style="height: 275px; object-fit: cover"
                 alt="..."
@@ -892,7 +907,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Cooking oils/Dalda Cooking oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -910,10 +925,11 @@
           <!-- Card 2 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
-                src="./Images/cooking oil/Habib Cooking Oil.png"
+                src="./Images/Oil/habib cooking oil.png"
                 class="card-img-top"
                 style="height: 275px; object-fit: cover"
                 alt="..."
@@ -933,7 +949,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Cooking oils/habib cooking oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -951,10 +967,11 @@
           <!-- Card 3 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
-                src="./Images/cooking oil/Meezan Cooking Oil.png"
+                src="./Images/Oil/meezan.png"
                 class="card-img-top"
                 style="height: 275px; object-fit: cover"
                 alt="..."
@@ -974,7 +991,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Cooking oils/meezan Cooking oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1006,6 +1023,7 @@
           <!-- Card 1 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1029,7 +1047,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Fruits/Mango.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1047,6 +1065,7 @@
           <!-- Card 2 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1070,7 +1089,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Fruits/orange.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1088,6 +1107,7 @@
           <!-- Card 3 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1111,7 +1131,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Fruits/Grapes.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1129,6 +1149,7 @@
           <!-- Card 4 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1152,7 +1173,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Fruits/Apple.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1170,6 +1191,7 @@
           <!-- Card 5 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1193,7 +1215,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Fruits/kiwi.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1211,6 +1233,7 @@
           <!-- Card 6 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1234,7 +1257,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Fruits/Banana.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1266,6 +1289,7 @@
           <!-- Card 1 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1289,7 +1313,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Mustard oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1307,6 +1331,7 @@
           <!-- Card 2 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1330,7 +1355,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/organic groundnut oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1348,6 +1373,7 @@
           <!-- Card 3 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1371,7 +1397,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Almond Oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1389,6 +1415,7 @@
           <!-- Card 4 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1412,7 +1439,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Coconut Oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1430,6 +1457,7 @@
           <!-- Card 5 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1453,7 +1481,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Whole Wheat Grain.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1471,6 +1499,7 @@
           <!-- Card 6 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1494,7 +1523,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Barley.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1512,6 +1541,7 @@
           <!-- Card 7 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1535,7 +1565,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Wheat Flour.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1553,6 +1583,7 @@
           <!-- Card 8 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1576,7 +1607,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Premium Basmati Rice.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1594,6 +1625,7 @@
           <!-- Card 9 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1617,7 +1649,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Rice Flour.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1635,6 +1667,7 @@
           <!-- Card 10 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1658,7 +1691,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Wheat Dalia.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1676,6 +1709,7 @@
           <!-- Card 11 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-right"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1699,7 +1733,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Rice Bran Oil.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1717,6 +1751,7 @@
           <!-- Card 11 -->
           <div
             class="col-lg-4 col-md-6 col-sm-12 mb-3 d-flex justify-content-center"
+            data-aos="fade-left"
           >
             <div class="card shadow" style="width: 18rem">
               <img
@@ -1740,7 +1775,7 @@
                 >
                   <div class="text-center w-50">
                     <i class="fa-solid fa-circle-info text-success"></i>
-                    <a href="#" class="text-decoration-none text-black"
+                    <a href="./Detail Pages/Agro Products/Multigrain Flour.html" class="text-decoration-none text-black"
                       >View Details</a
                     >
                   </div>
@@ -1764,7 +1799,7 @@
     <section class="container-fluid p-4 bg-success">
       <div class="container bg-success p-3">
         <div class="row text-center">
-          <div class="col-sm-6 bg-success p-5">
+          <div class="col-sm-6 bg-success p-5" data-aos="fade-right">
             <h4 class="text-white fw-bolder">Visit Our Firm</h4>
             <p class="text-white">
               Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rerum
@@ -1772,7 +1807,7 @@
               quam nesciunt?
             </p>
           </div>
-          <div class="col-sm-6 align-content-center">
+          <div class="col-sm-6 align-content-center" data-aos="fade-left">
             <button class="visitBtn p-2 rounded-5">
               <a href="index.html" class="text-decoration-none">Visit</a>
             </button>
@@ -1787,7 +1822,9 @@
     <section class="py-5 bg-light">
       <div class="container">
         <div class="text-center mb-5">
-          <h2 class="fw-bold text-success">Customer's Review</h2>
+          <h2 class="fw-bold text-success" data-aos="fade">
+            Customer's Review
+          </h2>
           <p class="lead">
             Real experiences from people who love STAR BRAND Organic Foods
           </p>
@@ -1795,7 +1832,7 @@
 
         <div class="row g-4">
           <!-- Review 1 -->
-          <div class="col-md-4">
+          <div class="col-md-4" data-aos="fade-right">
             <div class="card h-100 border-success review-card">
               <div class="card-body">
                 <div class="mb-3 text-warning">
@@ -1837,7 +1874,7 @@
           </div>
 
           <!-- Review 2 -->
-          <div class="col-md-4">
+          <div class="col-md-4" data-aos="fade-fade">
             <div class="card h-100 border-success review-card">
               <div class="card-body">
                 <div class="mb-3 text-warning">
@@ -1879,7 +1916,7 @@
           </div>
 
           <!-- Review 3 -->
-          <div class="col-md-4">
+          <div class="col-md-4" data-aos="fade-left">
             <div class="card h-100 border-success review-card">
               <div class="card-body">
                 <div class="mb-3 text-warning">
@@ -2046,7 +2083,16 @@
     </footer>
 
     <!-- FOOTER END -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.min.js"></script>
+    <script src="bootstrap-5.3.5-dist/js/bootstrap.min.js"></script>
+
+    <!-- Aos Animation script and code  -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        offset: 300,
+        duration: 800,
+        once: true,
+      });
+    </script>
   </body>
 </html>

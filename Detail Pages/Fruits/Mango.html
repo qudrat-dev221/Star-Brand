@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Review</title>
+      <!-- Aos animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Aos animation -->
+
+    <link rel="stylesheet" href="../../bootstrap-5.3.5-dist/css/bootstrap.min.css">
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css"
+    />
+
+    <style>
+   
+  .detail-addcart:hover {
+    background: white !important;
+    color: green !important;
+    border: 2px solid green !important;
+  }
+</style>
+
+    </style>
+  </head>
+  <body class="">
+    <!-- Page Outer Background and Padding -->
+    <div class="container-fluid p-2 bg-light">
+      <!-- Main White Container Box -->
+      <div class="container bg-white p-2">
+        <!-- Product Image Section -->
+        <div class="row justify-content-center">
+          <div class="col-md-7 col-12 text-center mb-4" data-aos="fade-right">
+            <img
+              src="../../Images/fruits/mango.png"
+              class="img-fluid rounded shadow-lg"
+              style="object-fit: cover"
+            />
+          </div>
+        </div>
+
+        <!-- Product Details Section -->
+        <div class="row justify-content-center">
+          <div class="col-md-10 col-12 py-2">
+            <!-- Product Title -->
+            <h2 class="fw-bold text-success" >Mango</h2>
+
+            <!-- Star Rating Section -->
+            <div class="text-warning">
+              <span>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </span>
+              <span class="text-muted">(4.5/5 based based on 120 reviews)</span>
+            </div>
+
+            <!-- Product Description -->
+            <div class="py-1">
+              <p class="text-muted">
+                A mango is a sweet, juicy tropical fruit with a vibrant yellow-orange flesh and a unique flavor, commonly enjoyed fresh, in smoothies, or as a topping in desserts.
+              </p>
+            </div>
+
+            <!-- Price Display -->
+            <div id="price ">
+              <h3 class="text-success">
+                $19.00
+                <span class="text-muted" style="font-size: 0.7rem">/kg</span>
+              </h3>
+            </div>
+
+            <!-- Action Buttons Section -->
+            <div class="d-flex flex-wrap gap-4 mt-3">
+              <!-- Add to Cart Button -->
+              <button
+                class="detail-addcart btn btn-outline-success btn-lg flex-grow-1 text-white bg-success"
+                style="font-size: 0.9rem"
+              >
+                <i class="fa-solid fa-cart-shopping"></i> Add To Cart
+              </button>
+
+              <!-- Continue Shopping Button -->
+              <button
+                class="btn btn-outline-secondary btn-lg flex-grow-1 text-muted"
+                style="font-size: 0.9rem"
+              >
+                <i class="fa-solid fa-arrow-left"></i> Continue Shopping
+              </button>
+            </div>
+
+            <!-- Divider Line -->
+            <hr class="mt-4 mb-4" />
+
+            <!-- Product Features Heading -->
+            <h5 class="fw-bold mb-3">
+              <i class="fas fa-certificate text-success me-2"></i>
+              Why choose this product?
+            </h5>
+
+            <!-- Features List -->
+            <ul class="list-unstyled">
+              <li class="py-1">
+                <i class="fas fa-truck text-success me-2"></i>Fast & Free
+                Delivery on orders over $500
+              </li>
+              <li class="py-1">
+                <i class="fas fa-check-circle text-success me-2"></i>100%
+                Organic Certified
+              </li>
+              <li class="py-1">
+                <i class="fas fa-seedling text-success me-2"></i>Zero Pesticides
+                & Chemicals
+              </li>
+              <li class="py-1">
+                <i class="fas fa-heart text-success me-2"></i>Rich in
+                antioxidants and fiber
+              </li>
+            </ul>
+
+            <!-- Special Offer Banner -->
+            <div class="alert alert-success d-flex align-items-center">
+              <i class="fas fa-info-circle fs-4 me-3"></i>
+              <div>
+                <strong>Special Offer:</strong> Buy 5kg and get 10% discount!
+                Use code <span class="fw-bold">ORGANIC10</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <!-- FOOTER END -->
+    <script src="bootstrap-5.3.5-dist/js/bootstrap.min.js"></script>
+
+    <!-- Aos Animation script and code  -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        offset: 300,
+        duration: 800,
+        once: true,
+      });
+    </script>
+  </body>
+</html>

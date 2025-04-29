@@ -2,24 +2,31 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>About Us</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Aos animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Aos animation -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
-
+    <link rel="stylesheet" href="bootstrap-5.3.5-dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="media.css" />
+    <title>About Us</title>
   </head>
   <body>
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
       <div class="container d-flex align-items-center justify-content-between">
-        <a href="index.html" class="navbar-brand ps-2">STAR BRAND</a>
+        <a href="index.html" class="navbar-brand ps-2" data-aos="fade-right"
+          >STAR BRAND</a
+        >
 
         <!-- d-lg-none wala cart icon yahan se hata diya gaya hai -->
 
@@ -35,25 +42,25 @@
 
         <div class="collapse navbar-collapse justify-content-center" id="">
           <ul class="navbar-nav">
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="index.html" class="nav-link">HOME</a>
             </li>
             <li class="nav-item">
               <a href="index.html#Products" class="nav-link">PRODUCTS</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="Contact.html" class="nav-link">CONTACT US</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="Query.html" class="nav-link">QUERY</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item" data-aos="fade-right">
               <a href="Aboutus.html" class="nav-link">ABOUT US</a>
             </li>
           </ul>
         </div>
 
-        <div class="d-none d-lg-block">
+        <div class="d-none d-lg-block" data-aos="fade-right">
           <button class="cart-btn">
             <a href="#" class="cart-icon">
               <i class="fa-solid fa-cart-shopping"></i>
@@ -162,7 +169,7 @@
         <h2 class="text-center fw-bold text-success">About Us</h2>
 
         <div class="row align-items-center mt-4 align-content-center">
-          <div class="col-md-6">
+          <div class="col-md-6" data-aos="fade-right">
             <h3 class="fw-bold">We Are Your Favourite Store.</h3>
             <p>
               Tuas quisquam quo gravida proident harum, aptent ligula anim
@@ -174,6 +181,7 @@
           </div>
           <div
             class="col-md-6 d-flex justify-content-center align-items-center"
+            data-aos="fade-left"
           >
             <img
               src="./Images/review/review2.jpg"
@@ -190,10 +198,12 @@
     <div class="container-fluid bg-black">
       <div class="container p-5">
         <div class="text-center">
-          <h3 class="text-white">Numbers Speak For Themselves!</h3>
+          <h3 class="text-white" data-aos="fade">
+            Numbers Speak For Themselves!
+          </h3>
         </div>
         <div class="row">
-          <div class="col-md-5 p-3">
+          <div class="col-md-5 p-3" data-aos="fade-right">
             <div class="text-center p-3 text-white">
               <h4 class="p-1">5,000+</h4>
               <p
@@ -221,7 +231,7 @@
               </p>
             </div>
           </div>
-          <div class="col-md-7 p-4">
+          <div class="col-md-7 p-4" data-aos="fade-left">
             <div class="text-center text-white">
               <h4 class="p-2">5,000+</h4>
               <p
@@ -246,7 +256,7 @@
     <div class="container-fluid p-5">
       <div class="container py-3 border px-5 border-success">
         <div class="row align-items-center" id="midlePart">
-          <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+          <div class="col-lg-6 col-12 mb-4 mb-lg-0" data-aos="fade-right">
             <img
               src="./Images/review/review3.jpg"
               alt="Best Organic Fruits from Pakistan"
@@ -254,7 +264,7 @@
               style="max-height: 500px; object-fit: cover"
             />
           </div>
-          <div class="col-lg-6 ps-lg-5">
+          <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
             <h2 class="fw-bold text-success mb-4">
               Pakistan's Best Organic Fruits<br />
             </h2>
@@ -441,6 +451,16 @@
       </div>
     </footer>
     <!-- footer end  -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="bootstrap-5.3.5-dist/js/bootstrap.min.js"></script>
+
+    <!-- Aos Animation script and code  -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        offset: 300,
+        duration: 600,
+        once: true,
+      });
+    </script>
   </body>
 </html>
